@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+env/
+
+api_keys.txt
+leaksearch.ini
+*.ini.bak
+
+report*.json
+*.log
+
+.DS_Store
+Thumbs.db
